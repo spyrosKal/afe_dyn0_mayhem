@@ -1,0 +1,51 @@
+# ============================================================
+#  afe_dyn0_mayhem  —  .gitignore
+#  Keeps the full buildable STM32CubeIDE project + GUI source,
+#  but leaves out build output, IDE temp files, and the Python
+#  virtual environment (huge, and regenerable from requirements).
+# ============================================================
+
+# STM32CubeIDE / Eclipse
+.settings/
+.project
+.cproject
+
+# ---- STM32CubeIDE build output ----
+/Debug/
+/Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+
+# STM32CubeMX code generation backups
+*.launch
+*.log
+
+# ---- Eclipse / CubeIDE workspace cruft ----
+.metadata/
+
+# ---- Python GUI (gui/) ----
+# NEVER commit the virtual environment: ~1 GB and contains files
+# >100 MB that GitHub rejects. Recreate it from gui/requirements.txt.
+gui/.venv/
+**/__pycache__/
+*.pyc
+
+# Optional: uncomment the next line if you DON'T want your logged
+# test data (gui/data/, ~51 MB) in the repo.
+# gui/data/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor temp ----
+*.swp
+*.tmp
+*.bak

@@ -1,0 +1,11 @@
+{
+  "last_csv_dir": "C:/Users/spyro/STM32CubeIDE/workspace_2.1.0/afe_dyn0_mayhem/gui/data/13_07_2026",
+  "graph_plot1_vars": [
+    "Va",
+    "Vb",
+    "Vc"
+  ],
+  "graph_plot2_vars": [
+    "pll_theta"
+  ]
+}
