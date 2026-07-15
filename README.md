@@ -1,2 +1,2 @@
 # afe_dyn0_mayhem
-AFE inverter dyno firmware
+AFE converter dyno firmware
