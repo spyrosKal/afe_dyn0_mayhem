@@ -21,9 +21,3 @@ WHAT WAS ADAPTED (matches the firmware exactly):
   - Control frame unchanged (14 bytes); firmware uses the
     "Enable inverter (GD)" checkbox as afe_enable_cmd, other fields ignored.
 
-NOTES:
-  - Control tab still shows torque/velocity spinboxes from the motor GUI.
-    They are sent but the AFE firmware ignores them. Safe to leave as-is.
-  - Log channel scales: GUI value = (int16 << 8) / scale. Firmware defaults:
-    volts x50 (scale 12800), amps/temps x100 (25600), 3V3/5V rails x1000 (256000),
-    pll theta x5000. Leave scale 0 in the GUI to keep firmware defaults.
